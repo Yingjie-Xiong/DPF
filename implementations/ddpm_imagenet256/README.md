@@ -27,6 +27,17 @@ runner, one launcher, one README, and one `FROZEN_CONFIG.json`.
 The formal output is the direct unmodified `t=0` tensor. Visualization PNGs
 may clamp to `[-1, 1]`.
 
+## Model Weights
+
+Use the OpenAI unconditional ADM / guided-diffusion ImageNet-256 checkpoint:
+[256x256_diffusion_uncond.pt](https://openaipublic.blob.core.windows.net/diffusion/jul-2021/256x256_diffusion_uncond.pt).
+The architecture matches the packaged
+`common/configs/model/imagenet256ddpm.yaml` configuration, including
+`class_cond: False`. DAPS commonly stores these same weights as
+`checkpoints/imagenet256.pt`; see the [DAPS repository](https://github.com/zhangbingliang2019/DAPS)
+and [checkpoint folder](https://drive.google.com/drive/folders/1jElnRoFv7b31fG0v6pTSQkelbSX3xGZh).
+This is not the Ho and Salimans classifier-free guidance checkpoint.
+
 ## Sampling-Budget Terminology
 
 The frozen DDPM protocol uses **12 outer noise levels**. The value 12 denotes

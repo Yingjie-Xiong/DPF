@@ -19,6 +19,23 @@ included under `implementations/ddpm_imagenet256/common/`. The external DDPM
 asset is the pretrained checkpoint referenced by
 `common/configs/model/imagenet256ddpm.yaml`.
 
+Generative model checkpoints:
+
+- DDPM / ImageNet-256 uses the OpenAI unconditional ADM checkpoint from
+  [guided-diffusion](https://github.com/openai/guided-diffusion):
+  [256x256_diffusion_uncond.pt](https://openaipublic.blob.core.windows.net/diffusion/jul-2021/256x256_diffusion_uncond.pt).
+  The packaged configuration has `class_cond: False`; in DAPS-style layouts the
+  same weights may be renamed to `checkpoints/imagenet256.pt`. This is not the
+  Ho and Salimans classifier-free guidance checkpoint. For the DAPS naming
+  convention, see the [DAPS repository](https://github.com/zhangbingliang2019/DAPS)
+  and its [Google Drive checkpoint folder](https://drive.google.com/drive/folders/1jElnRoFv7b31fG0v6pTSQkelbSX3xGZh).
+- SD3.5-Medium / FFHQ-768 uses
+  [stabilityai/stable-diffusion-3.5-medium](https://huggingface.co/stabilityai/stable-diffusion-3.5-medium);
+  the full Hugging Face file tree is
+  [here](https://huggingface.co/stabilityai/stable-diffusion-3.5-medium/tree/main).
+  This model is gated, so download and local loading require Hugging Face login
+  and acceptance of the Stability AI license.
+
 ## Path Configuration
 
 Machine-specific paths were replaced by `your path`. Search for that exact

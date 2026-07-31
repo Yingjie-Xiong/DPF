@@ -6,6 +6,25 @@ on ten inverse problems. It includes two experimental settings:
 - a pixel-space DDPM on ImageNet-256;
 - SD3.5-Medium on FFHQ-768.
 
+## External Model Weights
+
+Model weights are not redistributed in this source package. Use the following
+upstream checkpoints:
+
+- DDPM / ImageNet-256: OpenAI unconditional ADM from
+  [guided-diffusion](https://github.com/openai/guided-diffusion), specifically
+  [256x256_diffusion_uncond.pt](https://openaipublic.blob.core.windows.net/diffusion/jul-2021/256x256_diffusion_uncond.pt).
+  This matches the packaged `class_cond: False` ImageNet-256 configuration and
+  may be stored locally as `checkpoints/imagenet256.pt`, matching the DAPS
+  naming convention. It is not the Ho and Salimans classifier-free guidance
+  checkpoint. DAPS reference links: [repository](https://github.com/zhangbingliang2019/DAPS)
+  and [checkpoint folder](https://drive.google.com/drive/folders/1jElnRoFv7b31fG0v6pTSQkelbSX3xGZh).
+- SD3.5-Medium / FFHQ-768: [stabilityai/stable-diffusion-3.5-medium](https://huggingface.co/stabilityai/stable-diffusion-3.5-medium)
+  on Hugging Face. The full file tree is available
+  [here](https://huggingface.co/stabilityai/stable-diffusion-3.5-medium/tree/main).
+  This is a gated model; log in to Hugging Face and accept the Stability AI
+  license before downloading or loading it.
+
 ## Project Layout
 
 ```text

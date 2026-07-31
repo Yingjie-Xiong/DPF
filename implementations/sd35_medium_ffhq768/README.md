@@ -21,6 +21,14 @@ task adapter. `verify_paper_algorithm1.py` and
 Every task has one `FROZEN_CONFIG.json`. Model weights, clean images,
 measurements, fixed operator states, and result files are external.
 
+## Model Weights
+
+Use [stabilityai/stable-diffusion-3.5-medium](https://huggingface.co/stabilityai/stable-diffusion-3.5-medium)
+for the SD3.5-Medium prior. The complete Hugging Face file tree is available
+[here](https://huggingface.co/stabilityai/stable-diffusion-3.5-medium/tree/main).
+This is a gated model: log in to Hugging Face and accept the Stability AI
+license before downloading the files or loading the model from a local cache.
+
 ## Sampling-Budget Terminology
 
 The frozen SD3.5-Medium protocol uses **10 outer flow levels**. The value 10
