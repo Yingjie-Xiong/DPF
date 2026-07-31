@@ -1,4 +1,4 @@
-# DPF: Anonymous Reproducibility Package
+# DPF: Direct Posterior Flow for Image Inverse problems
 
 This repository contains the source code and reproducibility metadata for DPF
 on ten inverse problems. It includes two experimental settings:
