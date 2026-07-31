@@ -98,23 +98,3 @@ Detailed setup and asset expectations are documented in
 map is available in [`docs/TASKS.md`](docs/TASKS.md). The exact
 operator-generation inputs and output layouts are documented in
 [`operators/OPERATOR_STATE_GENERATION.md`](operators/OPERATOR_STATE_GENERATION.md).
-
-## Integrity Check
-
-Run the source-package audit from the repository root:
-
-```bash
-python verify_release.py
-```
-
-The script checks the project layout, task coverage, frozen configurations,
-Python syntax, JSON syntax, excluded binary assets, cache files, and common
-identity/path leaks. `MANIFEST_SHA256.txt` records the final file-level
-SHA-256 digests.
-
-## Anonymous Release
-
-Machine-specific paths are represented by the literal placeholder
-`your path`. No checkpoints, private credentials, server addresses, generated
-results, or repository metadata are included. See
-[`docs/ANONYMITY_AUDIT.md`](docs/ANONYMITY_AUDIT.md) for the release audit.
