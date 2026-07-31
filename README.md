@@ -6,10 +6,6 @@ on ten inverse problems. It includes two experimental settings:
 - a pixel-space DDPM on ImageNet-256;
 - SD3.5-Medium on FFHQ-768.
 
-The release is source-only. Model checkpoints, datasets, fixed per-image
-operator states, degraded measurements, and experiment outputs are not
-redistributed.
-
 ## Project Layout
 
 ```text
@@ -54,8 +50,6 @@ redistributed.
 | Nonlinear | HDR reconstruction |
 | Nonlinear | Colorization |
 
-Phase retrieval is outside the ten-task study and is not included.
-
 ## Algorithm Organization
 
 Both implementations follow the paper's Algorithm 1:
@@ -70,11 +64,7 @@ Both implementations follow the paper's Algorithm 1:
 8. return the direct state at `t=0`.
 
 The released DDPM configuration uses 12 outer noise levels, and the released
-SD3.5-Medium configuration uses 10 outer flow levels. These are outer
-discretization counts, not neural-function-evaluation counts.
-
-Task-specific terminal projections, overwrites, harmonization, and readouts are
-not part of the formal output path.
+SD3.5-Medium configuration uses 10 outer flow levels.
 
 ## Getting Started
 
