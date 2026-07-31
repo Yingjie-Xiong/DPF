@@ -1,0 +1,42 @@
+{
+  "box_inpainting": {
+    "operator_class": "InpaintingOperator",
+    "state": "per-image mask"
+  },
+  "random_inpainting": {
+    "operator_class": "InpaintingOperator",
+    "state": "per-image mask"
+  },
+  "super_resolution": {
+    "operator_class": "SuperResolutionOperator",
+    "state": "fixed 12x resizer"
+  },
+  "compressed_sensing": {
+    "operator_class": "CompressedSensingOperator",
+    "state": "fixed variable-density partial-Fourier mask"
+  },
+  "gaussian_deblur": {
+    "operator_class": "BlurOperator",
+    "state": "fixed Gaussian kernel"
+  },
+  "motion_deblur": {
+    "operator_class": "BlurOperator",
+    "state": "fixed motion kernel"
+  },
+  "nonlinear_deblur": {
+    "operator_class": "NonlinearDeblurOperator",
+    "state": "per-image BKSE kernel latent"
+  },
+  "jpeg_restoration": {
+    "operator_class": "JPEGOperator",
+    "state": "quality factor 10"
+  },
+  "hdr_restoration": {
+    "operator_class": "HDROperator",
+    "state": "scale 0.5 with clipping"
+  },
+  "colorization": {
+    "operator_class": "ColorizationOperator",
+    "state": "fixed RGB channel weights"
+  }
+}

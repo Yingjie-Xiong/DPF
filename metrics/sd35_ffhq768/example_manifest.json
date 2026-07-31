@@ -1,0 +1,38 @@
+{
+  "experiment_id": "dpf_sd35_ffhq768",
+  "limit": 1000,
+  "reference_dir": "your path",
+  "output_dir": "your path",
+  "tasks": {
+    "box_inpainting": {
+      "recon_dir": "your path"
+    },
+    "random_inpainting": {
+      "recon_dir": "your path"
+    },
+    "super_resolution": {
+      "recon_dir": "your path"
+    },
+    "compressed_sensing": {
+      "recon_dir": "your path"
+    },
+    "gaussian_deblur": {
+      "recon_dir": "your path"
+    },
+    "motion_deblur": {
+      "recon_dir": "your path"
+    },
+    "nonlinear_deblur": {
+      "recon_dir": "your path"
+    },
+    "jpeg": {
+      "recon_dir": "your path"
+    },
+    "hdr": {
+      "recon_dir": "your path"
+    },
+    "colorization": {
+      "recon_dir": "your path"
+    }
+  }
+}

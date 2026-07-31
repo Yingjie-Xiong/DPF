@@ -1,0 +1,50 @@
+{
+  "experiment_id": "dpf_ddpm_imagenet256",
+  "limit": 1000,
+  "imagenet_root": "your path",
+  "imagenet_manifest": "your path/imagenet1000_manifest.json",
+  "output_dir": "your path",
+  "tasks": {
+    "box_inpainting": {
+      "recon_tensor_dir": "your path",
+      "recon_png_dir": "your path"
+    },
+    "random_inpainting": {
+      "recon_tensor_dir": "your path",
+      "recon_png_dir": "your path"
+    },
+    "super_resolution": {
+      "recon_tensor_dir": "your path",
+      "recon_png_dir": "your path"
+    },
+    "compressed_sensing": {
+      "recon_tensor_dir": "your path",
+      "recon_png_dir": "your path",
+      "tensor_pattern": "{image_id}_sample.pt"
+    },
+    "gaussian_deblur": {
+      "recon_tensor_dir": "your path",
+      "recon_png_dir": "your path"
+    },
+    "motion_deblur": {
+      "recon_tensor_dir": "your path",
+      "recon_png_dir": "your path"
+    },
+    "nonlinear_deblur": {
+      "recon_tensor_dir": "your path",
+      "recon_png_dir": "your path"
+    },
+    "jpeg": {
+      "recon_tensor_dir": "your path",
+      "recon_png_dir": "your path"
+    },
+    "hdr": {
+      "recon_tensor_dir": "your path",
+      "recon_png_dir": "your path"
+    },
+    "colorization": {
+      "recon_tensor_dir": "your path",
+      "recon_png_dir": "your path"
+    }
+  }
+}

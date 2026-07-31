@@ -1,0 +1,7 @@
+{
+  "operator": "gaussian_blur",
+  "kernel_size": 61,
+  "intensity": 3.0,
+  "padding": "reflect",
+  "groups": 3
+}

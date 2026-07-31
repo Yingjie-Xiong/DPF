@@ -1,0 +1,5 @@
+{
+  "operator": "inpainting",
+  "formula": "x * mask",
+  "mask_dir": "your path"
+}

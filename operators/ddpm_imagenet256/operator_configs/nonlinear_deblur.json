@@ -1,0 +1,13 @@
+{
+  "operator": "nonlinear_blur",
+  "bkse_options": "your path",
+  "pretrained": "your path",
+  "random_kernel_shape": [
+    1,
+    512,
+    2,
+    2
+  ],
+  "random_kernel_scale": 1.2,
+  "input_mapping": "[-1,1] -> [0,1], adaptKernel, then [0,1] -> [-1,1], clamp"
+}

@@ -1,0 +1,4 @@
+{
+  "operator": "hdr_saturation",
+  "formula": "clip(x / 0.5, -1, 1)"
+}

@@ -1,0 +1,26 @@
+{
+  "protocol_id": "sd35_ffhq768_metrics_psnr_ssim_lpips_fid_v1",
+  "reference_dataset": "your path",
+  "reference_count": 1000,
+  "paired_image_domain": "saved RGB PNG decoded to float32 [0,1]",
+  "paired_resize": null,
+  "paired_border_crop": 0,
+  "psnr": "piq.psnr(data_range=1.0, reduction='none')",
+  "ssim": "piq.ssim(data_range=1.0, reduction='none')",
+  "lpips": "piq.LPIPS(replace_pooling=True, reduction='none')",
+  "fid": "torch_fidelity.calculate_metrics(isc=False,fid=True,kid=False)",
+  "rng_seed": 42,
+  "samples_shuffle": false,
+  "samples_find_deep": false,
+  "software_lock": "requirements.txt",
+  "formal_server_sha256": {
+    "evaluate_sd35.py": "686220a8ee20357c14bc4a85cbe83b68399c1a535d4748cc6a77c9f2de87e895",
+    "aggregate_results.py": "5193141a3190990d8b074d2b4fe50bb2980387d736cb282e800656727cdf7a9a",
+    "requirements.txt": "e44bf0cfd989e9a8c67f3c6c22db7d19390067edb11b1e2578600515a9267bbc"
+  },
+  "packaged_four_metric_sha256": {
+    "evaluate_sd35.py": "c807ccc8d0dc7d85d407305806b57c4542e9a5efdf79ce8a7dfae68455cd4dc8",
+    "aggregate_results.py": "26ccb215d479de4a85e77b13ef3d2a18dbc37fcb0d5c6f3ccad12d0a045c2843",
+    "requirements.txt": "e44bf0cfd989e9a8c67f3c6c22db7d19390067edb11b1e2578600515a9267bbc"
+  }
+}

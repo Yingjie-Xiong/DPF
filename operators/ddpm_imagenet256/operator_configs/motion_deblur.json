@@ -1,0 +1,7 @@
+{
+  "operator": "motion_blur",
+  "kernel_size": 61,
+  "intensity": 0.5,
+  "padding": "reflect",
+  "groups": 3
+}

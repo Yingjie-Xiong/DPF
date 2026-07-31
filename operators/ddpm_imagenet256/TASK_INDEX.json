@@ -1,0 +1,62 @@
+{
+  "box_inpainting": {
+    "operator_class": "InpaintingFixed",
+    "module": "dps_fixed_operators.py",
+    "configuration": "operator_configs/box_inpainting.json",
+    "state": "per-image fixed mask"
+  },
+  "random_inpainting": {
+    "operator_class": "InpaintingFixed",
+    "module": "dps_fixed_operators.py",
+    "configuration": "operator_configs/random_inpainting.json",
+    "state": "per-image fixed mask"
+  },
+  "super_resolution": {
+    "operator_class": "SuperResolutionFixed",
+    "module": "dps_fixed_operators.py",
+    "configuration": "operator_configs/super_resolution.json",
+    "state": "fixed 4x cubic antialiased resizer"
+  },
+  "compressed_sensing": {
+    "operator_class": "CompressedSensingFixed",
+    "module": "dps_fixed_operators.py",
+    "configuration": "operator_configs/compressed_sensing.json",
+    "state": "fixed Walsh-Hadamard permutation"
+  },
+  "gaussian_deblur": {
+    "operator_class": "BlurFixed",
+    "module": "dps_fixed_operators.py",
+    "configuration": "operator_configs/gaussian_deblur.json",
+    "state": "fixed Gaussian kernel"
+  },
+  "motion_deblur": {
+    "operator_class": "BlurFixed",
+    "module": "dps_fixed_operators.py",
+    "configuration": "operator_configs/motion_deblur.json",
+    "state": "fixed motion kernel"
+  },
+  "nonlinear_deblur": {
+    "operator_class": "NonlinearBlurFixed",
+    "module": "dps_fixed_operators.py",
+    "configuration": "operator_configs/nonlinear_deblur.json",
+    "state": "per-image BKSE kernel latent"
+  },
+  "jpeg_restoration": {
+    "operator_class": "JPEGFixed",
+    "module": "dps_fixed_operators.py",
+    "configuration": "operator_configs/jpeg_restoration.json",
+    "state": "quality factor 10"
+  },
+  "hdr_restoration": {
+    "operator_class": "HDRFixed",
+    "module": "dps_fixed_operators.py",
+    "configuration": "operator_configs/hdr_restoration.json",
+    "state": "fixed scale 0.5 with clipping"
+  },
+  "colorization": {
+    "operator_class": "ColorizationFixed",
+    "module": "dps_fixed_operators.py",
+    "configuration": "operator_configs/colorization.json",
+    "state": "fixed RGB channel weights"
+  }
+}

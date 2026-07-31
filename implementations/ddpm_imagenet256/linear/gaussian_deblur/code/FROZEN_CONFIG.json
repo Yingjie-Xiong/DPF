@@ -1,0 +1,26 @@
+{
+  "task": "gaussian_deblur",
+  "method": "DPF",
+  "paper_evaluation_images": 1000,
+  "algorithm": "paper_algorithm_1",
+  "outer_noise_levels": 12,
+  "tau_anchor": 0.5,
+  "observation_noise_std": 0.005,
+  "seed": 42,
+  "sigma_schedule": "vp_native",
+  "sigma_max": 100.0,
+  "anchor": "A^T(AA^T+lambda_a I)^-1*y",
+  "anchor_regularization": 0.001,
+  "anchor_pcg_iterations": 50,
+  "covariance": "isotropic sigma_k^2 I",
+  "solver": "matrix-free PCG",
+  "pcg_iterations": 10,
+  "pcg_tolerance": 0.0001,
+  "eta_bounds": [
+    0.0,
+    10.0
+  ],
+  "higher_order": "adaptive corrected-endpoint extrapolation",
+  "terminal_readout": null,
+  "formal_output": "direct_Z_t0_tensor"
+}

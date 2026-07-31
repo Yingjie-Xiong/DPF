@@ -1,0 +1,85 @@
+{
+  "method": "DPF",
+  "paper_evaluation_images": 1000,
+  "freeze_date": "2026-07-13",
+  "task": "random_inpainting",
+  "observation_noise": 0.005,
+  "model": {
+    "path": "your path",
+    "prompt_file": "your path",
+    "prompt": "a high-quality face image",
+    "guidance_scale": 1.0,
+    "dtype": "bfloat16"
+  },
+  "data": {
+    "dataset": "FFHQ768",
+    "clean_root": "your path",
+    "degraded_root": "your path",
+    "operator_root": "your path",
+    "start": 0,
+    "end": 1000,
+    "base_seed": 20260706
+  },
+  "dpf": {
+    "outer_flow_levels": 10,
+    "schedule_mode": "flowdps_finite",
+    "tau_anchor": 0.5,
+    "anchor_mode": "harmonic",
+    "harmonic_iterations": 512,
+    "covariance_mode": "tweedie_fd_xs",
+    "covariance_fd_xs_rms": 0.01,
+    "measurement_fd_rms": 0.001,
+    "linear_solver": "gmres",
+    "linear_iterations": 3,
+    "linear_tolerance": 0.0,
+    "observation_covariance_diagonal": 2.5e-05,
+    "epsilon_post": 2.5e-05,
+    "epsilon_eta": 1e-08,
+    "epsilon_beta": 1e-08,
+    "extrapolation_mode": "adaptive",
+    "eta_min": 0.0,
+    "eta_max": 2.0,
+    "eta_schedule_mode": "constant",
+    "particles": 1,
+    "particle_select_s": 0.5,
+    "particle_seed_stride": 1000003,
+    "particle_score_mode": "boundary_rms",
+    "particle_boundary_width": 1,
+    "posterior_outer_iterations": 1,
+    "iterated_gn_s_min": 0.3,
+    "iterated_gn_s_max": 0.7,
+    "iterated_gn_backtracking_steps": 4,
+    "boundary_blend_mode": "none"
+  },
+  "formal_output": "direct_decode_D_Z_t0",
+  "full_run": {
+    "shards": [
+      [
+        0,
+        250
+      ],
+      [
+        250,
+        500
+      ],
+      [
+        500,
+        750
+      ],
+      [
+        750,
+        1000
+      ]
+    ],
+    "gpu_per_shard": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "separate_output_directory_per_shard": true,
+    "skip_existing": true,
+    "save_hard_projection_ablation": false,
+    "safety_lock": "CONFIRM_FULL=YES"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "task": "hdr_restoration",
+  "method": "DPF",
+  "paper_evaluation_images": 1000,
+  "variant": "HDR-D",
+  "algorithm": "paper_algorithm_1",
+  "outer_noise_levels": 12,
+  "tau_anchor": 0.5,
+  "observation_noise_std": 0.005,
+  "seed": 42,
+  "sigma_schedule": "vp_native",
+  "sigma_max": 50.0,
+  "operator": "clip(2*x,-1,1)",
+  "anchor": "y/2",
+  "covariance": "isotropic sigma_k^2 I",
+  "posterior": "clipping-aware local Gauss-Newton",
+  "solver": "matrix-free PCG",
+  "pcg_iterations": 3,
+  "pcg_tolerance": 0.0001,
+  "eta_bounds": [
+    0.0,
+    10.0
+  ],
+  "higher_order": "adaptive corrected-endpoint extrapolation",
+  "terminal_readout": null,
+  "formal_output": "direct_Z_t0_tensor"
+}

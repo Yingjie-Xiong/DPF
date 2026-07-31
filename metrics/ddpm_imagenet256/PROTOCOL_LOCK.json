@@ -1,0 +1,34 @@
+{
+  "protocol_id": "ddpm_imagenet256_metrics_psnr_ssim_lpips_fid_v1",
+  "reference_dataset": "your path",
+  "reference_count": 1000,
+  "paired_image_domain": "float reconstruction tensors and exact transformed ImageNet references, mapped and clipped to [0,1]",
+  "reference_preprocess": "RGB, Resize(256), CenterCrop(256), ToTensor, Normalize((0.5,0.5,0.5),(0.5,0.5,0.5))",
+  "paired_border_crop": 0,
+  "psnr": "piq.psnr(data_range=1.0, reduction='none')",
+  "ssim": "piq.ssim(data_range=1.0, reduction='none')",
+  "lpips": "piq.LPIPS(replace_pooling=True, reduction='none')",
+  "fid": "torch_fidelity.calculate_metrics(isc=False,fid=True,kid=False)",
+  "rng_seed": 42,
+  "samples_shuffle": false,
+  "samples_find_deep": false,
+  "validation": {
+    "runtime": "formal DDPM server environment",
+    "paired_metric_equivalence": "PSNR, SSIM, and LPIPS each matched the server eval.py with maximum absolute error 0.0 on deterministic two-image tensors",
+    "cli_import": "passed"
+  },
+  "software_lock": "requirements.txt",
+  "formal_server_sha256": {
+    "eval.py": "7be251df164d9afcffac69bc4175b30ff6e1cc95f9c0ce4aecf127652235c30e",
+    "compute_sr_fidelity_projected.py": "9dd5df0377936178451ee66ba6b56dcdf22e5436e9c215e9632e061a759eaf7e",
+    "compute_cs_fidelity_projected.py": "0df9af0f7e31af42dbd923064b03a9661f58b1c2a85e73e1dc58b7109c8fba88",
+    "compute_gd_fidelity.py": "4f0402736d1b025b0904b4b750df0aab685d7c8f9de12985bab500f07fe0ead0",
+    "compute_motion_fidelity.py": "0ffc2882cf0d1664824174abf5c125b3eac99547d0280395319251953b3e655b",
+    "evaluate_fid.py": "61291fd3d0ef652570fd721ad6f595881d91667061b9b4cb28d6f832e3e1f274"
+  },
+  "packaged_four_metric_sha256": {
+    "evaluate_ddpm.py": "56d7fba3591425e2a9d7589f7ce196a103d36965279394fd90ea7a352b58e14b",
+    "aggregate_results.py": "ca51c844e6d900e62d2587510d29f4e0a074097f797a40698e55bb3cf678c146",
+    "requirements.txt": "ce1600c346869e365a4f2d2e631c4cef92e716d27d6b39f2f7a30c59eba63bdc"
+  }
+}

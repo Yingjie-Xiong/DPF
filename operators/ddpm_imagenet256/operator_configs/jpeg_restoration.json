@@ -1,0 +1,5 @@
+{
+  "operator": "jpeg_roundtrip",
+  "qf": 10,
+  "input_range": "[-1,1]"
+}

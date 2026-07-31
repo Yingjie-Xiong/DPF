@@ -1,0 +1,17 @@
+{
+  "operator": "colorization_rgb_to_gray",
+  "dps_worker": "your path",
+  "weights": [
+    0.3333,
+    0.3334,
+    0.3333
+  ],
+  "formula": "sum_c x_c * weight_c",
+  "measurement_shape": [
+    1,
+    1,
+    256,
+    256
+  ],
+  "deterministic_no_noise": true
+}

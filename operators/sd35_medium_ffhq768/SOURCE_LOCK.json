@@ -1,0 +1,19 @@
+{
+  "benchmark": "SD3.5-Medium / FFHQ-768",
+  "requested_task_count": 10,
+  "phase_retrieval_in_task_index": false,
+  "formal_shared_operator_sha256": "c9d2e989f608c76b57ec2800c509e96cca85799ff4139f84f2359bb0bc328289",
+  "packaged_anonymized_shared_operator_sha256": "1c0d5d574d294a922b114f63bc6aee0f03789a54d23e38677fe2cc4764a73913",
+  "shared_operator_hash_matches_formal_full_experiment_contract": true,
+  "formal_generator_sha256": "125778251c86f5439af9afd98374372fcfb443888ba3b37c372bced73094333b",
+  "packaged_anonymized_generator_sha256": "39af7c4c399bf3c81ead5f0acf894c293309cf13720ff42c576b81d505b5dd46",
+  "resizer_sha256": "9c1608459afee012b714178fc99bef5b3c0cb7dba73b9c709db27287d4c6d78a",
+  "jpeg_torch_sha256": "5875ab1d6b3a540e4484b320f9c17eb86cd5c8dc2743ee79edab9ca26d2539a5",
+  "jpeg_dct_sha256": "fb4343d0b6bfaecb127412685bfbf648e5356c99071aa56d340da27da8d92c17",
+  "jpeg_quantization_sha256": "eb99821f3dafa3cf9fb770544aa7b014809258d6bb55ef049f0b84aa3871b951",
+  "bkse_source_file_count": 66,
+  "bkse_source_tree_sha256": "5146df5aea4e5831fe67620eed7ac2d28a830887ef9c0bbeddbccf9b809765a2",
+  "operator_state_files_included": false,
+  "measurements_included": false,
+  "model_weights_included": false
+}

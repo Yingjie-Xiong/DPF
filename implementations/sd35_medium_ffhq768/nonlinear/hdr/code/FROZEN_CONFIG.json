@@ -1,0 +1,65 @@
+{
+  "freeze_id": "SD35_HDR_DPF_D_ADAPTIVE_EXTRAPOLATION",
+  "method": "DPF",
+  "paper_evaluation_images": 1000,
+  "frozen_audit_date": "2026-07-16",
+  "task": {
+    "name": "hdr_restoration",
+    "resolution": 768,
+    "operator": "clip(2*x,-1,1)",
+    "observation_noise": 0.005,
+    "public_operator_root": "your path",
+    "measurement_root": "your path"
+  },
+  "model": {
+    "path": "your path",
+    "prompt_file": "your path",
+    "prompt": "a high-quality face image",
+    "guidance_scale": 1.0,
+    "vae_encode": "latent_dist.mode",
+    "vae_scaling_and_shift": true
+  },
+  "common_solver": {
+    "outer_flow_levels": 10,
+    "schedule": "flowdps_finite",
+    "flow_shift": 4.0,
+    "tau_anchor": 0.5,
+    "covariance": "isotropic_sigma_squared",
+    "posterior_solver": "pcg",
+    "posterior_iterations": 3,
+    "observation_covariance_diagonal": 2.5e-05,
+    "epsilon_post": 2.5e-05,
+    "posterior_outer_iterations": 1,
+    "transport_ls": true,
+    "eta_min": 0.0,
+    "eta_max": 2.0,
+    "epsilon_beta": 1e-08,
+    "true_residual_gating": false,
+    "per_step_pixel_projection": false,
+    "formal_output": "direct_decode_D_Z_t0"
+  },
+  "primary": {
+    "name": "HDR-D",
+    "role": "formal_configuration",
+    "extrapolation_mode": "adaptive"
+  },
+  "formal_outputs_per_variant": [
+    "raw_decoded_png",
+    "reconstructed_png",
+    "reconstructed_pt",
+    "diagnostics_json"
+  ],
+  "formal_save_raw_pt": false,
+  "full_run_order": [
+    "HDR-D"
+  ],
+  "full_run_shards": 4,
+  "full_run_waits_for_all_shards": true,
+  "full_run_safety_lock": "CONFIRM_FULL=YES",
+  "combined_view": "hard_links_no_data_duplication",
+  "excluded": [
+    "fixed_gain_4",
+    "historical_recursive_direction_smoothing",
+    "adjacent_raw_direction_fusion"
+  ]
+}

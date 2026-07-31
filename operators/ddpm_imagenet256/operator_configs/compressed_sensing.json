@@ -1,0 +1,16 @@
+{
+  "operator": "walsh_hadamard_compressed_sensing",
+  "dps_task_alias": "cs_restoration",
+  "dps_worker": "your path",
+  "channels": 3,
+  "img_size": 256,
+  "ratio": 0.25,
+  "internal_divisor": 4,
+  "seed": 42,
+  "perm_path": "your path",
+  "measurement_shape": [
+    1,
+    49152
+  ],
+  "deterministic_no_noise": true
+}
