@@ -50,8 +50,6 @@ upstream checkpoints:
 |   `-- TASKS.md
 |-- requirements.txt
 |-- environment.yml
-|-- verify_release.py
-`-- MANIFEST_SHA256.txt
 ```
 
 ## Included Tasks
